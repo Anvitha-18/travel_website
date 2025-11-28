@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Namma Kudla</title>
+    <link rel="icon" href="images/travel_logo.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="images/travel_logo.png" alt="logo" width="100px" height="100px">
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="destination.html">Destination</a>
+            <a href="contact.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <div class="mains">
+            <h1 class="page-heading">Get in Touch with the Kudla Team 💬</h1>
+
+            <div class="contact-container">
+                
+                <section class="contact-form-section">
+                    <h2>Send Us a Message</h2>
+                    <form id="contact-form" class="contact-form">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+
+                        <label for="message">Your Message / Feedback</label>
+                        <textarea id="message" name="message" required></textarea>
+
+                        <button type="submit" style="margin-top: 20px;">Submit Message</button>
+                    </form>
+                    <p id="form-message" style="margin-top: 15px; color: #007bff; font-weight: bold; display: none;">Thank you for your message! We'll get back to you soon.</p>
+                </section>
+
+                <section class="contact-info-section">
+                    <h2>Our Information</h2>
+                    <p>Whether you're looking to share your travel story, enquire about a guide, or report a bug, we're here to listen. We aim to respond to all queries within 48 hours.</p>
+                    
+                    <div class="info-item">
+                        <span><i class="fas fa-envelope"></i></span>
+                        <p><strong>Email:</strong> support@nammakudla.in</p>
+                    </div>
+
+                    <div class="info-item">
+                        <span><i class="fas fa-phone"></i></span>
+                        <p><strong>Phone:</strong> +91 98765 43210</p>
+                    </div>
+
+                    <div class="info-item">
+                        <span><i class="fas fa-map-marker-alt"></i></span>
+                        <p><strong>Office:</strong> Kadri Road, Mangalore, Karnataka, India - 575003</p>
+                    </div>
+
+                    <h3 style="margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 5px;">Follow Us</h3>
+                    <div style="font-size: 2em;">
+                        <a href="#"><i class="fab fa-facebook-square" style="color: #3b5998; margin-right: 15px;"></i></a>
+                        <a href="#"><i class="fab fa-twitter-square" style="color: #1da1f2; margin-right: 15px;"></i></a>
+                        <a href="#"><i class="fab fa-instagram-square" style="color: #e4405f;"></i></a>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Namma Kudla Travel Blog. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            
+            // Basic JavaScript for interactiveness: Show success message
+            const form = document.getElementById('contact-form');
+            const message = document.getElementById('form-message');
+            
+            // Simulate form submission success
+            form.reset(); // Clear the form fields
+            message.style.display = 'block'; // Show the success message
+            
+            // Hide the message after 5 seconds
+            setTimeout(() => {
+                message.style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
